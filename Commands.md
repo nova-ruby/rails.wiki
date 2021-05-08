@@ -1,4 +1,3 @@
-# Commands
 All the commands availble in the extension.
 
 Types of commands:
