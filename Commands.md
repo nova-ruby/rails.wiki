@@ -66,6 +66,11 @@ Open the Stimulus Reference website in your favorite web browser.
 
 ID: `tommasonegri.rails.commands.documentation.openStimulusReference`
 
+### Extension Wiki
+Open the Extension Wiki website in your favorite web browser.
+
+ID: `tommasonegri.rails.commands.documentation.openExtensionWiki`
+
 ---
 
 ## Editor
