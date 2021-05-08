@@ -24,6 +24,11 @@ Display a list of all the migrations in the project and let the user open the se
 
 ID: `tommasonegri.rails.commands.migrations.list`
 
+### Rollback
+A wrapper for `rails db:rollback`.
+
+ID: `tommasonegri.rails.commands.migrations.rollback`
+
 ### Search Documentation
 Display a list of documentations to search in and ask for research terms.
 
