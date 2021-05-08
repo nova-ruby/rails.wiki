@@ -86,11 +86,11 @@ ID: `tommasonegri.rails.commands.sidebar.aboutRails.reload`
 ### Migrate
 Apply the latest migration.
 
-ID: `tommasonegri.rails.commands.pumaServer.kill`
+ID: `tommasonegri.rails.commands.migrations.migrate`
 
 ### Kill Puma Server
 A wrapper for `pkill -9 -f 'rb-fsevent|rails|spring|puma'`.
 
 You can use this command for killing al the leftover processes that might cause issues after for example a Nova crash.
 
-ID: `tommasonegri.rails.commands.database.migrate`
+ID: `tommasonegri.rails.commands.pumaServer.kill`
