@@ -24,6 +24,11 @@ Display a list of all the migrations in the project and let the user open the se
 
 ID: `tommasonegri.rails.commands.migrations.list`
 
+### Migrate
+A wrapper for `rails db:migrate`.
+
+ID: `tommasonegri.rails.commands.migrations.migrate`
+
 ### Rollback
 A wrapper for `rails db:rollback`.
 
@@ -87,11 +92,6 @@ ID: `tommasonegri.rails.commands.reload`
 Force the About Rails sidebar view to reload itself and all the data.
 
 ID: `tommasonegri.rails.commands.sidebar.aboutRails.reload`
-
-### Migrate
-Apply the latest migration.
-
-ID: `tommasonegri.rails.commands.migrations.migrate`
 
 ### Kill Puma Server
 A wrapper for `pkill -9 -f 'rb-fsevent|rails|spring|puma'`.
