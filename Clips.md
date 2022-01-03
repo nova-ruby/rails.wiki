@@ -9,14 +9,14 @@ Groups of Clips:
 
 ## ERB
 
-#### ERB Expression
+#### Expression
 - name: `ERB expression`
 - shortcut: `ctrl-x`
 - syntax: `html+erb`
 - trigger: `<%`
 - content: `<% $0 %>`
 
-#### ERB Insert
+#### Insertion
 - name: `ERB insert`
 - shortcut: `ctrl-z`
 - syntax: `html+erb`
