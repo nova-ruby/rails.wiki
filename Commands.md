@@ -39,6 +39,16 @@ The search will use the `site:documentation.website` feature of **DuckDuckGo**.
 
 ID: `tommasonegri.rails.commands.documentation.search`
 
+#### Routes
+Open the Rails Routes web interface `/rails/info/routes`.
+
+ID: `tommasonegri.rails.commands.info.routes`
+
+#### Project Properties
+Open the Rails Project Properties web interface `/rails/info/properties`.
+
+ID: `tommasonegri.rails.commands.info.properties`
+
 #### Rails Guides
 Open the Rails Guides website in your favorite web browser.
 
@@ -96,3 +106,24 @@ A wrapper for `pkill -9 -f 'rb-fsevent|rails|spring|puma'`.
 You can use this command for killing al the leftover processes that might cause issues after for example a Nova crash.
 
 ID: `tommasonegri.rails.commands.pumaServer.kill`
+
+#### Update Stimulus Manifest
+A wrapper for `bin/rails stimulus:manifest:update`.
+
+You can use this command for updating your Stimulus manifest file.
+
+ID: `tommasonegri.rails.commands.stimulus.manifest.update`
+
+#### Pin Package to Importmap
+A wrapper for `bin/importmap pin`.
+
+You can use this command for pinning packages to importmap.
+
+ID: `tommasonegri.rails.commands.importmap.pin`
+
+#### Unpin Package from Importmap
+A wrapper for `bin/importmap pin`.
+
+You can use this command for unpinning packages from importmap.
+
+ID: `tommasonegri.rails.commands.importmap.unpin`
